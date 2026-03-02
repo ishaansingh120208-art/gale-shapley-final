@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#C5A97C" # Institutional Gold
+backgroundColor = "#0E1117" # Deep slate/black
+secondaryBackgroundColor = "#1A1C23" # Slightly lighter slate for contrast
+textColor = "#E0E0E0" # Crisp off-white
+font = "serif" # Classic financial typography
